@@ -1,7 +1,7 @@
 ## Git Branch Naming 규칙
 
 ```
-{branch 항목}/{컨텍스트 이름}/{작업 이름}
+{branch 항목}/{컨텍스트 이름}-{Github Issue Number}_{작업 이름}
 ```
 
 1. 브랜치 항목과 컨텍스트, 작업 이름은 소문자로 작성
