@@ -82,3 +82,21 @@ public interface RequestMember {
 
 #### 추상화 인터페이스를 구현한 클래스의 Naming Convention
 요청 도메인에서 구현하는 **추상화 인터페이스를 구현한 클래스** 의 Naming Convention은 아래와 같습니다.
+```
+{추상화 인터페이스 이름}Service
+
+- 구분자로 대문자를 사용합니다.
+예) RequestMemberService (RequestMember 인터페이스를 구현한 클래스)
+```
+
+**예시)**
+
+``` java
+// Member 도메인에 사용자의 정보를 요청하는 추상화 인터페이스를 구현한 클래스 
+
+@InfraService
+public class RequestMemberService implements RequestMember {
+    FindMemberDTO getMemberById(long memberId);
+    ....
+}
+```
