@@ -6,7 +6,9 @@
 ### OAuth2 and JWT
 
 **전체 과정**
+
 ![image](https://github.com/The-Dark-Nights/back-end/assets/19159759/a0af54cc-1721-480d-93f5-fab7836ef56d)
+![image](https://github.com/The-Dark-Nights/back-end/assets/19159759/17322fa4-3f8d-4cd4-b15a-b05edc0186df)
 
 1. OAuth2 로그인 흐름은 사용자를 엔드포인트 `{server host}/oauth2/authorize/{provider}?redirect_uri=<redirect_uri_after_login>`로 전송하여 프런트엔드 클라이언트에서 시작됩니다.
 
