@@ -23,6 +23,9 @@
 4. 인증 요청과 관련된 모든 상태는 SecurityConfig에 지정된 authorizationRequestRepository를 사용하여 저장됩니다.
 5. 이제 사용자는 공급자 페이지에서 앱에 대한 권한을 허용/거부합니다. 사용자가 앱에 대한 권한을 허용하면 공급자는 인증 코드와 함께 사용자를 콜백 URL `{server host}/oauth2/callback/{provider}`로 리디렉션합니다. 사용자가 권한을 거부하면 동일한 callbackUrl로 리디렉션되지만 오류가 발생합니다.
 
+> 오류에 대한 자세한 설명은 아래 **JWT 토큰 유효성 검증**을 참고해주세요.
+
+
 <img width="1510" alt="CleanShot 2023-08-15 at 18 53 12@2x" src="https://github.com/The-Dark-Nights/back-end/assets/19159759/d04a16aa-74c9-4865-a871-9c6dc60c959d">
 
 
