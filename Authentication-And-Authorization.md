@@ -5,7 +5,7 @@
 
 ### OAuth2 and JWT
 
-#### 전체 과정
+**전체 과정**
 ![image](https://github.com/The-Dark-Nights/back-end/assets/19159759/a0af54cc-1721-480d-93f5-fab7836ef56d)
 
 1. OAuth2 로그인 흐름은 사용자를 엔드포인트 `{server host}/oauth2/authorize/{provider}?redirect_uri=<redirect_uri_after_login>`로 전송하여 프런트엔드 클라이언트에서 시작됩니다.
@@ -33,7 +33,7 @@
 ❗️ 발행한 JWT access token의 유효 시간은 2시간입니다. 2시간이 지났을 경우 재로그인을 해야 합니다.    
 ❗️ 현재 refresh token은 발급하지 않습니다. 추후 작업 내용에 따라 추가할 예정입니다.
 
-#### JWT 토큰
+**JWT 토큰**
 아래 이미지는 JWT 토큰의 예시입니다. ( [jwt.io](https://jwt.io) )
 ![image](https://github.com/The-Dark-Nights/back-end/assets/19159759/51d9fd5d-06fa-41e0-a916-bac86f829576)
 JWT 에는 아래와 같은 정보가 담겨져 있습니다.
@@ -51,7 +51,7 @@ JWT 에는 아래와 같은 정보가 담겨져 있습니다.
 
 * 위 access token을 로컬 스토리지에 저장하는 것은 클라이언트에서 처리한 것입니다.
 
-### JWT 토큰 유효성 검증
+**JWT 토큰 유효성 검증**
 JWT 토큰을 검증하여 유효하지 않을 경우 `401 Unauthorized` 상태 코드를 응답합니다. 그리고 상세한 에러 내용은 body의 message에 출력됩니다.
 
 ``` json
@@ -74,7 +74,7 @@ JWT 토큰을 검증하여 유효하지 않을 경우 `401 Unauthorized` 상태 
 - JWT 토큰의 서명 값이 잘못 입력 될때
 <img width="1511" alt="CleanShot 2023-08-15 at 18 13 08@2x" src="https://github.com/The-Dark-Nights/back-end/assets/19159759/31990eae-ed89-40ad-9bd4-9efd334c93b6">
 
-### 추후 추가 작업 내용
+# 추후 추가 작업 내용
 1. (back-end) 클라이언트에서 헤더에 담아 보낸 access token이 만료될 경우 에러 응답 body에 access token을 재발급받을 수 있는 api를 같이 담아 전송합니다.
 2. (back-end) access token을 재발급받을 수 있는 api를 개발합니다.
 3. (front-end) access token이 만료될 경우 access token을 재발급받을 수 있는 api를 호출한 후 access token을 업데이트합니다.
