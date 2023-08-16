@@ -82,5 +82,5 @@ JWT 토큰을 검증하여 유효하지 않을 경우 `401 Unauthorized` 상태 
 
 # 추후 추가 작업 내용
 1. (back-end) 클라이언트에서 헤더에 담아 보낸 access token이 만료될 경우 에러 응답 body에 access token을 재발급받을 수 있는 api를 같이 담아 전송합니다.
-2. (back-end) access token을 재발급받을 수 있는 api를 개발합니다.
+2. (back-end) access token을 재발급받을 수 있는 api를 개발합니다. (Spring Security에서 처리하지 않고 Auth Controller 단에서 새로운 API를 생성합니다.)
 3. (front-end) access token이 만료될 경우 access token을 재발급받을 수 있는 api를 호출한 후 access token을 업데이트합니다.
