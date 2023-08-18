@@ -4,7 +4,7 @@ Welcome to the Devigation back-end wiki!
 - [Authentication And Authorization](https://github.com/The-Dark-Nights/back-end/wiki/Authentication-And-Authorization)
 
 ## Devigation's Response Entity And Error Code
-- [Authentication And Authorization](https://github.com/The-Dark-Nights/back-end/wiki/Authentication-And-Authorization)
+- [Response-Entity And Error Code](https://github.com/The-Dark-Nights/back-end/wiki/Response-Entity-And-Error-Code)
 
 ## Devigation's Naming Convention For Back-end
 
