@@ -41,7 +41,7 @@ ControllerAdvice는 여러 컨트롤러에 대해 전역적으로 ExceptionHandl
 ![image](https://github.com/The-Dark-Nights/back-end/assets/19159759/55c0ba93-9012-40a8-9f2a-51c11f7341ae)
 
 Spring Security의 구조를 확인해보면 Filter에서 발생한 예외는 @ControllerAdvice의 적용범위 밖이란 점을 확인할 수 있습니다.
-![image](https://github.com/The-Dark-Nights/back-end/assets/19159759/a005a24b-d911-4a51-b997-f944ab2b8b54)
+![image](https://github.com/The-Dark-Nights/back-end/assets/19159759/a005a24b-d911-4a51-b997-f944ab2b8b54) {: width="300" height="300"}
 
 이러한 문제를 해결하기 위해 Security에 커스텀한 Filter 클래스에 @component 어노테이션을 추가한 후 HandlerExceptionResolver를 의존성을 추가하였습니다.
 
