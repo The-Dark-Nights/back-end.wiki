@@ -236,6 +236,7 @@ Spring은 이러한 문제를 위해 기본적으로 `ResponseEntity`를 제공�
 **즉, ResponseEntity를 통해 응답 형태를 클래스로 정의하고 클래스를 상황에 따라 유연하고 재사용성 높게 처리할 수 있습니다.**   
 
 
+### `{Domain}ResponseBody` 클래스
 **아래 클래스는 에러 상황에서의 응답 JSON에서 `results` 부분을 정의한 `ErrorResponseBody` 클래스입니다.** 
 **이 클래스를 활용하여 추후 정상 응답에서의 `results` 부분을 처리하면 됩니다.**
 **정상 응답에서의 `results` 부분의 경우 API 마다 전부 다르기 때문에 각 API 마다 새롭게 정의해주어야 합니다.**   
@@ -265,6 +266,7 @@ public class ErrorResponseBody {
     }
 }
 ```
+### `ApiResponse` 클래스
 **아래 클래스는 모든 API에서 공통으로 사용되는 부분을 정의한 `ApiResponse` 클래스입니다.** 
  
 **jackson 패키지의 `@JsonFormat(pattern="yyyy-MM-dd HH:mm:ss", timezone="Asia/Seoul")` 어노테이션을 통해 출력시간대를 서울로 고정하였습니다.**  
@@ -303,6 +305,7 @@ public class ApiResponse {
     }
 }
 ```
+### `{Domain}Response` 클래스
 **아래 클래스는 모든 ResponseEntity의 body에 직접 적용되는 `ErrorResponse` 클래스입니다.** 
 - `@JsonPropertyOrder()` 어노테이션은 해당 클래스를 JSON으로 직렬화 시 JSON 키값을 정렬하는 어노테이션입니다.    
 `result.*`의 경우 객체이기 때문에 다음과 같은 와일드카드 식으로 객체를 처리하였습니다.
