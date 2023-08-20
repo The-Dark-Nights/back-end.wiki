@@ -342,8 +342,3 @@ public class ErrorResponse {
 ```
 
 위 응답 클래스의 네이밍 규칙은 추후 [Code Naming Convention](https://github.com/The-Dark-Nights/back-end/wiki/Code-Naming-Convention)에 업데이트할 예정입니다.
-
-### 참고자료
-- https://bitgadak.tistory.com/10
-- https://velog.io/@csh0034/Spring-Security-Config-Refactoring
-- https://frogand.tistory.com/208
