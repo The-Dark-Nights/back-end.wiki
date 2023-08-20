@@ -254,6 +254,7 @@ Filter Chain을 2개를 설정하여 하나는 JWT 토큰을 검증하지 않는
 `TokenAuthenticationFilter`와 `AuthenticationExceptionFilter`에 @Component 어노테이션을 삭제하였기 때문입니다. 커스텀한 필터에 @Component를 삭제한 이유는 다음과 같습니다.
 
 **Spring Security 구조**
+
 Spring Boot 에서 Spring Security 는 두개의 필터 체인을 생성합니다. FilterChain(ApplicationFilterChain)과 SecurityFilterChain 입니다.
 
 <img src="https://github.com/The-Dark-Nights/back-end/assets/19159759/e995b74d-f9b6-43fc-9c1b-02dee2121fc0" width="500" height="500"/>
