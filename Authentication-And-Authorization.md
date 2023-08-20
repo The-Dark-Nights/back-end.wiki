@@ -316,3 +316,7 @@ public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
 
         return http.build();
 ```
+### 참고자료
+- https://bitgadak.tistory.com/10
+- https://velog.io/@csh0034/Spring-Security-Config-Refactoring
+- https://frogand.tistory.com/208
