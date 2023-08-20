@@ -366,7 +366,9 @@ Filter Chain을 2개를 설정하여 하나는 JWT 토큰을 검증하지 않는
 
 **Spring Security 구조**
 Spring Boot 에서 Spring Security 는 두개의 필터 체인을 생성합니다. FilterChain(ApplicationFilterChain)과 SecurityFilterChain 입니다.
+
 <img src="https://github.com/The-Dark-Nights/back-end/assets/19159759/e995b74d-f9b6-43fc-9c1b-02dee2121fc0" width="500" height="500"/>
+
 왼쪽에 FilterChain 은 기존의 WAS 의 필터체인(ApplicationFilterChain)입니다. 오른쪽의 SecurityFilterChain 은 Spring Security 에서 사용하는 필터체인이고 실제 인증 절차가 진행됩니다.
 
 간단하게 요약을 하면, SecurityFilterChain 이라는 기존 필터체인과 분리된 필터체인이 존재하는데, HTTP 요청을 가져와야 하기 때문에 특별한 필터(DelegatinFilterProxy)를 기존 WAS의 FilterChain 에 추가하여 SecurityFilterChain 으로 연결시켜 주는 역할을 하도록 한 것입니다.
@@ -376,6 +378,7 @@ Spring Boot 에서 Spring Security 는 두개의 필터 체인을 생성합니�
 SecurityFilterChain 를 통해 WAS 의 필터체인에서 분리되어 좀 더 Spring 스러운 환경에서 복잡한 필터링 조건을 추가하거나 세세한 작업을 할 수 있게 되어있습니다.
 
 이러한 구조에서 SecurityFilterChain을 여러 개 설정하면 다음과 같은 그림이 됩니다.
+
 <img src="https://github.com/The-Dark-Nights/back-end/assets/19159759/8595155a-d837-4ed0-b843-8cb62dae141c" width="500" height="500"/>
 
 이때 @Component를 통해 Filter를 추가하게 되면 어느 FilterChain에 추가가 될까요?
@@ -386,19 +389,22 @@ public class MyCustomFilter implement Filter {
 }
 ```
 위와 같이 @Component 어노테이션과 Filter 인터페이스를 이용하면 필터체인에 추가되는데, 이 경우 WAS의 ApplicationFilterChain에 추가됩니다.
+
 <img src="https://github.com/The-Dark-Nights/back-end/assets/19159759/211268a7-e400-40e0-b3b1-abfa8174a1e8" width="500" height="500"/>
+
 > 1. FilterRegistrationBean 을 통해 추가하는 경우도 WAS의 ApplicationFilterChain에 추가됩니다.
 > 2. @ServletComponentScan 어노테이션과 @WebFilter 어노테이션을 통해 추가하는 경우도 WAS의 ApplicationFilterChain에 추가됩니다.
 
 즉, @Component로 등록한 MyCustomFilter는 WAS의 ApplicationFilterChain 에 등록되어 있기 때문에 요청이 어느 SecurityFilterChain을 타든지와 무관하게 지나게 됩니다.
 아래는 /api/** 경로에 대한 요청이라도 MyCustomFilter를 포함한 ApplicationFilterChain 의 모든 필터를 지나는 것을 보여줍니다.
+
 ![image](https://github.com/The-Dark-Nights/back-end/assets/19159759/53e3d713-240f-49b6-b816-4bb9395cafca)
 
 위와 같은 Custom Filter의 추가방식으로 인해 @Component 어노테이션을 통한 Custom Filter추가를 제거하였습니다.
 
 이러한 문제점을 해결하기 위해서는 MyCustomFilter를 SecurityFilterChain 에 넣으려면 HttpSecurity를 설정하는 곳에서 필터를 추가하면 됩니다. 추가하고자 하는 필터가 Spring Security 에서 제공하는 필터거나 이를 상속했다면, http.addFilter(new 필터()) 로 추가할 수 있습니다. 그렇지 않다면 addFilterAfter(new 필터(), 기존필터.class) 형식이나 addFilterBefore(new 필터(), 기존필터.class) 형식으로 추가할 수 있습니다.
 
-```
+``` java
 // SecurityConfiguration
 ... 
 
