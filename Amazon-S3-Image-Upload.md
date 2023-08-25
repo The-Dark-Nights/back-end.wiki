@@ -240,3 +240,8 @@ cloud:
 
 - uploadImage 실행 후 반환되는 Url이 존재하는지 확인함으로써 제대로 저장되는지 확인했습니다.
     - 추가적으로 Spring Server에서 S3로 이미지를 저장하는 과정이 Transactional이 적용되지 않기 때문에 직접 만들어 놓은 deleteImage method로 직접 삭제해주었습니다.
+
+
+# 참고자료
+- https://jane514.tistory.com/10
+- https://europani.github.io/aws/2022/03/03/004-spring-s3.html
