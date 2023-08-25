@@ -33,7 +33,7 @@ cloud:
 
 ```java
 ...
-		@Value("${cloud.aws.credentials.access-key}")
+    @Value("${cloud.aws.credentials.access-key}")
     private String accessKey;
 
     @Value("${cloud.aws.credentials.secret-key}")
@@ -48,7 +48,7 @@ cloud:
 
 ```java
 ...
-	  @Bean
+    @Bean
     public AmazonS3Client amazonS3Client(){
         BasicAWSCredentials awsCreds= new BasicAWSCredentials(accessKey,secretKey);
         return (AmazonS3Client) AmazonS3ClientBuilder.standard()
@@ -104,7 +104,7 @@ cloud:
 
 ```java
 ...
-		private String createFileName(String fileName) {
+	private String createFileName(String fileName) {
         try {
             return UUID.randomUUID().toString().concat(getFileExtension(fileName));
         } catch (NullPointerException e) {
@@ -203,7 +203,7 @@ cloud:
 
 ```java
 ...
-	  @Autowired
+    @Autowired
     private AwsS3Service awsS3Service;
 ...
 ```
@@ -212,7 +212,7 @@ cloud:
 
 ```java
 ...
-	  final String fileName = "testImage"; //파일명
+    final String fileName = "testImage"; //파일명
     final String contentType = "png"; //파일타입
 
 	  MockMultipartFile imgFile = new MockMultipartFile(
@@ -229,7 +229,7 @@ cloud:
 
 ```java
 ...
-		String imgUrl = awsS3Service.uploadImage(imgFile);
+    String imgUrl = awsS3Service.uploadImage(imgFile);
     Assertions.assertNotNull(imgUrl);
 
     String[] imgLocation = imgUrl.split("/");
