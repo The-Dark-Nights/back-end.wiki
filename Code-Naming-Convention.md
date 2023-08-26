@@ -1,7 +1,5 @@
 ### Class Name Convention
 
-Devigation의 패키지 패턴은 CQRS 패턴입니다. 따라서 Command 패키지와 Query 패키지를 분리하여 OOP의 단일 책임 원칙에 기반한 네이밍 규칙이 필요합니다.
-
 <img width="555" alt="CleanShot 2023-08-09 at 09 05 08@2x" src="https://github.com/The-Dark-Nights/back-end/assets/19159759/e881e830-38b2-456f-9c15-8c61085c7513">
 <img width="433" alt="CleanShot 2023-08-09 at 09 05 28@2x" src="https://github.com/The-Dark-Nights/back-end/assets/19159759/12b80660-8c76-42f9-97c5-8c04649bccfe">
 
