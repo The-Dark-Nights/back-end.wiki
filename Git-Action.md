@@ -158,7 +158,7 @@ jobs:
 
 - yml파일 작성은 크게 위에서 설명한 workflow, job(여러가지 step)들로 구성되어 있습니다.
 
-[Creating starter workflows for your organization - GitHub AE Docs](https://docs.github.com/en/github-ae@latest/actions/using-workflows/creating-starter-workflows-for-your-organization)
+- [Creating starter workflows for your organization - GitHub AE Docs](https://docs.github.com/en/github-ae@latest/actions/using-workflows/creating-starter-workflows-for-your-organization)
 
 ### a. Workflow, job
 
@@ -344,7 +344,7 @@ jobs:
 > ![Untitled 5](https://github.com/The-Dark-Nights/back-end/assets/136034038/c3be4f6e-a474-4946-a819-62ccd4cde9f5)
 > 
 
-[](https://mageddo.com/tools/yaml-converter)
+- https://mageddo.com/tools/yaml-converter
 
 
 # 참고자료
