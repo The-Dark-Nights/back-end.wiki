@@ -341,7 +341,7 @@ jobs:
 > **yml로 작성할 경우 들여쓰기가 코드의 동작을 좌우하기 때문에 Propertires로 변환 후 다시 yml로 변환해서 등록하는 것이 좋습니다.**
 > 
 > 
-> ![Untitled 4](https://github.com/The-Dark-Nights/back-end/assets/136034038/57049225-01d3-4a34-96a1-0682d82f3fd5)
+> ![Untitled 5](https://github.com/The-Dark-Nights/back-end/assets/136034038/c3be4f6e-a474-4946-a819-62ccd4cde9f5)
 > 
 
 [](https://mageddo.com/tools/yaml-converter)
