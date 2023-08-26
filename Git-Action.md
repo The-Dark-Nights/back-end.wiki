@@ -152,7 +152,7 @@ jobs:
 > 
 > ![Untitled 1](https://github.com/The-Dark-Nights/back-end/assets/136034038/8e0d3bf0-4ce3-41f6-828f-2ea694da8581)
 > 
-- git repository에 연동한 project파일에 .github/workflows 경로에 yml파일을 생성합니다.
+- git repository에 연동한 project파일에 `.github/workflows` 경로에 yml파일을 생성합니다.
 
 ## 2. code작성
 
