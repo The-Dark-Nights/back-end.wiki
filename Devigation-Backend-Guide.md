@@ -1,5 +1,3 @@
-# Devigation Backend Guide
-
 # Intro
 
 Devigation 프로젝트의 목표는 일회성 개발 프로젝트가 아닌 지속적이고 확정성 있는 프로젝트를 만드는 것입니다. 
