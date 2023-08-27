@@ -315,11 +315,12 @@ jobs:
     - 단위 테스트 결과를 게시하기 위해 사용되는 액션입니다. 조건문으로 이 스텝은 항상 실행되도록 설정했으며  테스트 결과 파일(**`build/test-results/test/**/*.xml`**)을 사용하여 테스트 결과를 게시합니다.
     - 이 정보는 GitHub Actions의 빌드 결과 페이지에 표시되고, 테스트 성공 또는 실패에 대한 정보를 보여줍니다.
 
-> 테스트 통과 예시 사진 추가 + 실패 예시
+> 테스트 진행 및 통과
 > 
 > 
-> ![Untitled 1](https://github.com/The-Dark-Nights/back-end/assets/136034038/7dcf2f32-6ac3-4142-ad9b-27a9abe6183a)
-> 
+> ![image](https://github.com/The-Dark-Nights/back-end/assets/136034038/7348d3f4-d119-497d-a0b4-51eec91dd53c)
+> ![image](https://github.com/The-Dark-Nights/back-end/assets/136034038/4418d1d1-e906-4562-b6ac-8d3cd92ecbe9)
+ 
 
 ## 3. Secrets and variables 설정
 
