@@ -8,7 +8,7 @@
 > 
 > 
 > ![Untitled](https://github.com/The-Dark-Nights/back-end/assets/136034038/0dea33eb-cfe4-4d82-af97-0cf25c63079a)
-> 
+> 출처: https://www.synopsys.com/glossary/what-is-cicd.html
 - CI/CD는 현대 소프트웨어 개발 프로세스에서 핵심적인 역할을 하는 개념으로, "Continuous Integration"과 "Continuous Delivery" 또는 "Continuous Deployment"의 약어입니다. 이것은 소프트웨어 개발 및 배포를 더 빠르고 안정적으로 만드는 데 중요한 도구 및 방법론입니다.
 
 ### **Continuous Integration (CI - 지속적 통합)**
