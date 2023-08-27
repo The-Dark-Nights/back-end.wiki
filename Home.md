@@ -1,6 +1,6 @@
 Welcome to the Devigation back-end wiki!
 
-# Devigation 백엔드 팀의 팀내 가이드 문서
+# Devigation 백엔드 팀 가이드 문서
 - [Devigation Backend Guide](https://github.com/The-Dark-Nights/back-end/wiki/Devigation-Backend-Guide)
 
 ## Devigation's Authentication And Authorization
