@@ -22,4 +22,4 @@ Welcome to the Devigation back-end wiki!
 - [Amazon S3](https://github.com/The-Dark-Nights/back-end/wiki/Amazon-S3-Image-Upload)
 
 ## Drag and Drop
-- [Drag and Drop flow](https://github.com/The-Dark-Nights/back-end/wiki/React-Flow)
+- [React flow](https://github.com/The-Dark-Nights/back-end/wiki/React-Flow)
