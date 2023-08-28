@@ -42,9 +42,8 @@ React Flow에서 기본적으로 제공하는 컴포넌트를 사용하면 쉽�
 <img width="720" alt="Untitled" src="https://github.com/The-Dark-Nights/back-end/assets/74136791/c2412730-d50b-41b5-b92d-f3f6dea31a1f">
 
     
-    ReactFlow는 아래 코드에서 확인할 수  있듯 많은 instance를 제공합니다. 이와 관련된 정보는 하단 링크에서 확인할 수 있습니다. 참고로 배경에 기본적으로 있는 점들은 ReactFlow가 아닌 Background라는 Component에서 제공하는 style입니다.
-    
-    ```jsx
+ReactFlow는 아래 코드에서 확인할 수  있듯 많은 instance를 제공합니다. 이와 관련된 정보는 하단 링크에서 확인할 수 있습니다. 참고로 배경에 기본적으로 있는 점들은 ReactFlow가 아닌 Background라는 Component에서 제공하는 style입니다.
+```javascript
      <ReactFlow
             nodes={nodes}
             edges={edges}
@@ -52,9 +51,9 @@ React Flow에서 기본적으로 제공하는 컴포넌트를 사용하면 쉽�
             onEdgesChange={onEdgesChange}
             onConnect={onConnect}
       >
-    ```
+```
     
-    [ReactFlow Instance API - React Flow](https://reactflow.dev/docs/api/react-flow-instance/)
+[ReactFlow Instance API - React Flow](https://reactflow.dev/docs/api/react-flow-instance/)
     
 - Background
     
