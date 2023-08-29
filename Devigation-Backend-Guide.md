@@ -434,13 +434,147 @@ public class RequestMemberService implements RequestMember {
 ### 전체적인 구조
 
 ```
-
+<.
+├── domain
+│   ├── admin
+│   │   └── command
+│   │       └── application
+│   ├── category
+│   │   ├── command
+│   │   │   ├── application
+│   │   │   │   ├── dto
+│   │   │   │   └── service
+│   │   │   └── domain
+│   │   │       ├── aggregate
+│   │   │       │   ├── entity
+│   │   │       │   └── vo
+│   │   │       ├── repository
+│   │   │       └── service
+│   │   └── query
+│   │       └── domain
+│   │           └── aggregate
+│   │               ├── entity
+│   │               └── vo
+│   ├── member
+│   │   ├── command
+│   │   │   ├── application
+│   │   │   │   ├── dto
+│   │   │   │   └── service
+│   │   │   ├── domain
+│   │   │   │   ├── aggregate
+│   │   │   │   │   └── entity
+│   │   │   │   │       ├── enumType
+│   │   │   │   │       └── vo
+│   │   │   │   ├── repository
+│   │   │   │   └── service
+│   │   │   └── infra
+│   │   └── query
+│   │       ├── application
+│   │       │   ├── dto
+│   │       │   └── service
+│   │       └── domain
+│   │           ├── aggregate
+│   │           │   ├── entity
+│   │           │   │   ├── enumType
+│   │           │   │   └── vo
+│   │           │   └── vo
+│   │           ├── repository
+│   │           └── service
+│   ├── photo
+│   │   └── command
+│   │       ├── application
+│   │       │   ├── dto
+│   │       │   └── service
+│   │       └── domain
+│   │           ├── aggregate
+│   │           │   └── entity
+│   │           │       └── enumtype
+│   │           └── repository
+│   ├── post
+│   │   └── command
+│   │       ├── application
+│   │       │   ├── dto
+│   │       │   └── service
+│   │       └── domain
+│   │           ├── aggregate
+│   │           │   ├── entity
+│   │           │   └── vo
+│   │           └── repository
+│   └── roadmap
+│       ├── command
+│       │   ├── application
+│       │   │   ├── controller
+│       │   │   ├── dto
+│       │   │   └── service
+│       │   └── domain
+│       │       ├── RoadmapRepository
+│       │       ├── aggregate
+│       │       │   ├── entity
+│       │       │   └── vo
+│       │       └── service
+│       └── query
+│           └── domain
+│               ├── aggregate
+│               │   ├── entity
+│               │   └── vo
+│               └── repository
+├── global
+│   ├── advice
+│   ├── common
+│   │   ├── annotation
+│   │   └── response
+│   │       ├── api
+│   │       └── error
+│   ├── configuration
+│   ├── exception
+│   │   └── assertion
+│   ├── filter
+│   ├── handler
+│   └── security
+│       ├── command
+│       │   ├── application
+│       │   │   ├── controller
+│       │   │   ├── dto
+│       │   │   └── service
+│       │   ├── domain
+│       │   │   ├── aggregate
+│       │   │   │   ├── entity
+│       │   │   │   ├── util
+│       │   │   │   └── vo
+│       │   │   ├── exception
+│       │   │   ├── provider
+│       │   │   ├── repository
+│       │   │   └── service
+│       │   └── infra
+│       │       └── service
+│       └── token
+└── infra
+    └── aws
+        └── command
+            └── application
+                ├── controller
+                └── service
 ```
 
 ### Domain
 
 ```
-
+├── category
+│   │   ├── command
+│   │   │   ├── application
+│   │   │   │   ├── dto
+│   │   │   │   └── service
+│   │   │   └── domain
+│   │   │       ├── aggregate
+│   │   │       │   ├── entity
+│   │   │       │   └── vo
+│   │   │       ├── repository
+│   │   │       └── service
+│   │   └── query
+│   │       └── domain
+│   │           └── aggregate
+│   │               ├── entity
+│   │               └── vo
 ```
 
 `aggregate` 디렉터리는 Domain Entity 객체들이 공통적으로 사용할 객체들로 구성됩니다. 대표적으로 `Embeddable` 객체, `Enum` 객체, `vo` 객체 등이 있습니다.
@@ -453,7 +587,36 @@ public class RequestMemberService implements RequestMember {
 ### Global
 
 ```
-
+├── global
+│   ├── advice
+│   ├── common
+│   │   ├── annotation
+│   │   └── response
+│   │       ├── api
+│   │       └── error
+│   ├── configuration
+│   ├── exception
+│   │   └── assertion
+│   ├── filter
+│   ├── handler
+│   └── security
+│       ├── command
+│       │   ├── application
+│       │   │   ├── controller
+│       │   │   ├── dto
+│       │   │   └── service
+│       │   ├── domain
+│       │   │   ├── aggregate
+│       │   │   │   ├── entity
+│       │   │   │   ├── util
+│       │   │   │   └── vo
+│       │   │   ├── exception
+│       │   │   ├── provider
+│       │   │   ├── repository
+│       │   │   └── service
+│       │   └── infra
+│       │       └── service
+│       └── token
 ```
 
 global은 프로젝트 전방위적으로 사용되는 객체들(수평적 관심사)로 구성됩니다. 
@@ -462,8 +625,9 @@ common, util, config,security 등 프로젝트 전체에서 사용되는 클래�
 
 - common : 공통으로 사용되는 Value 객체들로 구성됩니다. 페이징 처리를 위한 Request, 공통된 응답을 주는 Response 객체들이 있습니다.
 - config : 스프링 각종 설정들로 구성됩니다.
-- error : 예외 핸들링을 담당하는 클래스로 구성됩니다. Exception Guide에서 설명했던 코드들이 있습니다.
+- exception : 예외 핸들링을 담당하는 클래스로 구성됩니다. Exception Guide에서 설명했던 코드들이 있습니다.
 - util : 유틸성 클래스들이 위치합니다.
+- security : Spring Security에 관한 내용들로 구성됩니다.
 
 그 밖에도 global 하게 설정하는 것들을 global 디렉터리에 위치 시킵니다.
 
