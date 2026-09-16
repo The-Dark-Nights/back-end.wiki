@@ -801,11 +801,3 @@ public class Email {
 이 예외는 `@ControllerAdvice`에서 적절하게 처리됩니다. 
 
 `@NotEmpty`, `@Email` 외에도 다양한 어노테이션들이 제공됩니다.
-
-# Test 가이드
-
-## 통합 테스트 Guide
-
-### API 테스트를 위한 토큰 처리 방법
-
-## 단위 테스트 Guide
